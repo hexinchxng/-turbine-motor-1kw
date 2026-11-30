@@ -1,0 +1,29 @@
+﻿# ---- CCS / Eclipse 临时与缓存 ----
+.jxbrowser-data/
+.metadata/
+RemoteSystemsTempFiles/
+dvt/
+.settings/
+.launches/
+*.launch
+
+# ---- TI 编译产物 ----
+*.obj
+*.out
+*.map
+*.pp
+*.d
+*.mk
+*.opt
+*.lst
+*.abs
+
+# ---- CCS 各编译配置输出目录 ----
+1Kw_Turbine_Motor/F28335_FLASH/
+1Kw_Turbine_Motor/F2833x_RAM/
+HVPM_DSP28335_Motor_posSeve_RES_AD2S1210/F28335_FLASH/
+HVPM_DSP28335_Motor_posSeve_RES_AD2S1210/F2833x_RAM/
+
+# ---- 大体积压缩包（如需保留请删掉下一行） ----
+*.zip
+*.rar
